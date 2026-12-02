@@ -56,7 +56,7 @@ gets interviews in Bengaluru or Dubai. career-skills starts by building a
 Python 3.10 or newer. No packages to install.
 
 ```bash
-git clone https://github.com/<your-username>/career-skills.git
+git clone https://github.com/sharoofhaneef/career-skills.git
 cd career-skills
 
 # Check a market pack
