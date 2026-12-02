@@ -58,6 +58,6 @@ jobs:
       - name: Bandit
         run: bandit -q -r tools -c pyproject.toml
       - name: Gitleaks secret scan
-        uses: gitleaks/gitleaks-action@v2
+        uses: gitleaks/gitleaks-action@v3
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
