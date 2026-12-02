@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "id": "gb-ai-automation-freelance",
+  "country": "GB",
+  "country_name": "United Kingdom",
+  "region": "",
+  "role": "AI automation freelancer",
+  "industry": "Small and medium businesses",
+  "goal": "freelance-clients",
+  "language": "en-GB",
+  "created": "2026-11-28",
+  "updated": "2026-11-28",
+  "status": "draft",
+  "rules": {
+    "profile_norms": [
+      { "text": "Use British spelling throughout (optimise, organisation, programme).", "level": "unverified" },
+      { "text": "Understated tone reads as credible. State results plainly; avoid superlatives like 'world-class' or 'guru'.", "level": "unverified" },
+      { "text": "Lead with the business problem solved and who it is for, not the tools used.", "level": "unverified" },
+      { "text": "Show a UK location or UK availability if targeting UK clients; buyers often filter by time zone.", "level": "unverified" },
+      { "text": "Personal details such as age, date of birth and marital status are not expected and should be left out.", "level": "unverified" }
+    ],
+    "hiring_channels": [
+      { "text": "LinkedIn for direct outreach to owners and operations managers of small businesses.", "level": "unverified" },
+      { "text": "Freelance marketplaces used by UK buyers: PeoplePerHour, Upwork, Fiverr.", "level": "unverified" },
+      { "text": "Referrals and local business networks carry a lot of weight with small UK firms.", "level": "unverified" }
+    ],
+    "keywords": [
+      { "text": "workflow automation", "level": "unverified" },
+      { "text": "process automation", "level": "unverified" },
+      { "text": "AI integration", "level": "unverified" },
+      { "text": "no-code / low-code (Zapier, Make, n8n)", "level": "unverified" },
+      { "text": "CRM automation", "level": "unverified" },
+      { "text": "GDPR-compliant", "level": "unverified" }
+    ],
+    "credentials": [
+      { "text": "Formal certificates matter less than case studies with measurable results for small-business buyers.", "level": "unverified" },
+      { "text": "Mentioning UK GDPR awareness helps when the work touches customer data.", "level": "unverified" }
+    ],
+    "outreach_norms": [
+      { "text": "Keep cold messages short, polite and specific; one clear question, no hard sell.", "level": "unverified" },
+      { "text": "Reference something specific about the recipient's business in the first line.", "level": "unverified" },
+      { "text": "Send at most one follow-up after about a week.", "level": "unverified" }
+    ],
+    "pay_notes": [
+      { "text": "Quote in GBP. Do not state market rates unless they come from a cited, recent source.", "level": "unverified" }
+    ],
+    "avoid": [
+      { "text": "Exaggerated claims or guaranteed results; UK buyers tend to read them as a warning sign.", "level": "unverified" },
+      { "text": "American spelling and phrasing in a profile aimed at UK clients.", "level": "unverified" }
+    ]
+  },
+  "rubric_weights": {
+    "headline": 15,
+    "about_hook": 12,
+    "about_body": 10,
+    "experience": 15,
+    "skills": 8,
+    "featured": 15,
+    "photo_banner": 7,
+    "recommendations": 8,
+    "activity": 6,
+    "custom_url": 4
+  }
+}

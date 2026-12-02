@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "id": "in-software-jobs",
+  "country": "IN",
+  "country_name": "India",
+  "region": "",
+  "role": "Software / automation engineer",
+  "industry": "Technology",
+  "goal": "job-seeking",
+  "language": "en-IN",
+  "created": "2026-11-28",
+  "updated": "2026-11-28",
+  "status": "draft",
+  "rules": {
+    "profile_norms": [
+      { "text": "Indian English spelling follows British conventions (organisation, colour).", "level": "unverified" },
+      { "text": "Recruiters scan for degree, tech stack and years of experience early; state them clearly near the top.", "level": "unverified" },
+      { "text": "List the tech stack explicitly in skills and in each role; keyword search drives recruiter discovery.", "level": "unverified" },
+      { "text": "State the current city and whether open to relocation, hybrid or remote.", "level": "unverified" },
+      { "text": "Notice period is commonly asked; mention availability when actively job seeking.", "level": "unverified" }
+    ],
+    "hiring_channels": [
+      { "text": "Naukri is widely used alongside LinkedIn; keep both profiles consistent.", "level": "unverified" },
+      { "text": "Employee referrals are a major route into many tech companies.", "level": "unverified" },
+      { "text": "Other job sites in use include Indeed India, Foundit and Instahyre.", "level": "unverified" }
+    ],
+    "keywords": [
+      { "text": "Python", "level": "unverified" },
+      { "text": "automation", "level": "unverified" },
+      { "text": "REST APIs", "level": "unverified" },
+      { "text": "cloud (AWS / Azure / GCP)", "level": "unverified" },
+      { "text": "LLM / generative AI integration", "level": "unverified" },
+      { "text": "SQL", "level": "unverified" }
+    ],
+    "credentials": [
+      { "text": "Cloud and vendor certifications are often used as screening filters for tech roles.", "level": "unverified" },
+      { "text": "Public project links (GitHub, live demos) help offset limited formal work experience.", "level": "unverified" }
+    ],
+    "outreach_norms": [
+      { "text": "Messages to recruiters can be direct: role of interest, key skills, availability, in a few lines.", "level": "unverified" },
+      { "text": "When asking for a referral, name the specific role and attach or link the CV.", "level": "unverified" }
+    ],
+    "pay_notes": [
+      { "text": "Pay is usually discussed as annual CTC in INR (LPA). Do not state ranges without a cited, recent source.", "level": "unverified" }
+    ],
+    "avoid": [
+      { "text": "Listing skills you cannot discuss in a technical interview.", "level": "unverified" },
+      { "text": "Gaps left unexplained; give a short, honest line about what you did in that time.", "level": "unverified" }
+    ]
+  },
+  "rubric_weights": {
+    "headline": 15,
+    "about_hook": 10,
+    "about_body": 8,
+    "experience": 20,
+    "skills": 14,
+    "featured": 8,
+    "photo_banner": 6,
+    "recommendations": 8,
+    "activity": 7,
+    "custom_url": 4
+  }
+}

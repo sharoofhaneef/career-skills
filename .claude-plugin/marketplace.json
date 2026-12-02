@@ -1,0 +1,16 @@
+{
+  "name": "career-skills",
+  "owner": {
+    "name": "Sha"
+  },
+  "plugins": [
+    {
+      "name": "career-skills",
+      "source": "./",
+      "description": "Market-aware LinkedIn and career skills for any country. Offline, fact-checked against your own story bank, never posts for you.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "category": "productivity"
+    }
+  ]
+}

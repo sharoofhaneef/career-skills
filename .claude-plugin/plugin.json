@@ -1,0 +1,10 @@
+{
+  "name": "career-skills",
+  "description": "Market-aware LinkedIn and career skills for any country. Builds a hiring profile for your country, role and goal, then audits your profile, matches you to job ads and writes posts and outreach using only facts from your own story bank. Offline, no scraping, never posts for you.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Sha"
+  },
+  "license": "MIT",
+  "keywords": ["linkedin", "career", "job-search", "freelance", "profile", "market", "privacy"]
+}

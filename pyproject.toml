@@ -1,0 +1,21 @@
+# Configuration for development tools only.
+# career-skills itself has no runtime dependencies: the scripts in tools/
+# use the Python standard library and run on Python 3.10+.
+
+[tool.ruff]
+target-version = "py310"
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "B", "S", "UP", "I"]
+ignore = ["E501"]
+
+[tool.ruff.lint.per-file-ignores]
+# Tests build attack strings on purpose, and must import `helpers` first
+# because it puts tools/ on the import path.
+"tests/*" = ["S", "B", "I"]
+# tools/ add their own folder to sys.path before importing siblings.
+"tools/*" = ["E402"]
+
+[tool.bandit]
+exclude_dirs = ["tests"]

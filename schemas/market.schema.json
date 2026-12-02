@@ -1,0 +1,99 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/career-skills/schemas/market.schema.json",
+  "title": "Market pack",
+  "description": "Hiring norms for one country (optionally one region), role and goal. Every rule carries its own provenance so a skill can tell a checked fact from a guess.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "id", "country", "role", "goal", "language", "created", "updated", "rules", "rubric_weights"],
+  "properties": {
+    "schema_version": { "type": "integer", "enum": [1] },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z]{2}(-[a-z0-9]+)*$",
+      "description": "Lowercase ISO country code, then optional region/role slugs, e.g. gb-ai-automation-freelance"
+    },
+    "country": {
+      "type": "string",
+      "pattern": "^[A-Z]{2}$",
+      "description": "ISO 3166-1 alpha-2 code, e.g. GB, IN, AE, DE"
+    },
+    "country_name": { "type": "string", "minLength": 2, "maxLength": 80 },
+    "region": { "type": "string", "maxLength": 80, "description": "City or region; empty means the whole country" },
+    "role": { "type": "string", "minLength": 2, "maxLength": 120 },
+    "industry": { "type": "string", "maxLength": 120 },
+    "goal": { "type": "string", "enum": ["job-seeking", "freelance-clients", "authority"] },
+    "language": {
+      "type": "string",
+      "pattern": "^[a-z]{2}(-[A-Z]{2})?$",
+      "description": "BCP 47 tag for spelling and tone, e.g. en-GB, en-IN, en-US"
+    },
+    "created": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+    "updated": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+    "status": {
+      "type": "string",
+      "enum": ["draft", "reference"],
+      "description": "reference = maintained in this repo and reviewed by a named person; draft = anything else"
+    },
+    "reviewed_by": { "type": "string", "maxLength": 120 },
+    "rules": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["profile_norms", "hiring_channels", "keywords", "outreach_norms"],
+      "properties": {
+        "profile_norms": { "$ref": "#/$defs/ruleList" },
+        "hiring_channels": { "$ref": "#/$defs/ruleList" },
+        "keywords": { "$ref": "#/$defs/ruleList" },
+        "credentials": { "$ref": "#/$defs/ruleList" },
+        "outreach_norms": { "$ref": "#/$defs/ruleList" },
+        "pay_notes": { "$ref": "#/$defs/ruleList" },
+        "avoid": { "$ref": "#/$defs/ruleList" }
+      }
+    },
+    "rubric_weights": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Points per profile section. Must add up to exactly 100 (checked by tools/validate.py).",
+      "required": ["headline", "about_hook", "about_body", "experience", "skills", "featured", "photo_banner", "recommendations", "activity", "custom_url"],
+      "properties": {
+        "headline": { "$ref": "#/$defs/weight" },
+        "about_hook": { "$ref": "#/$defs/weight" },
+        "about_body": { "$ref": "#/$defs/weight" },
+        "experience": { "$ref": "#/$defs/weight" },
+        "skills": { "$ref": "#/$defs/weight" },
+        "featured": { "$ref": "#/$defs/weight" },
+        "photo_banner": { "$ref": "#/$defs/weight" },
+        "recommendations": { "$ref": "#/$defs/weight" },
+        "activity": { "$ref": "#/$defs/weight" },
+        "custom_url": { "$ref": "#/$defs/weight" }
+      }
+    }
+  },
+  "$defs": {
+    "weight": { "type": "integer", "minimum": 0, "maximum": 40 },
+    "ruleList": {
+      "type": "array",
+      "maxItems": 40,
+      "items": { "$ref": "#/$defs/rule" }
+    },
+    "rule": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["text", "level"],
+      "properties": {
+        "text": { "type": "string", "minLength": 3, "maxLength": 400 },
+        "level": {
+          "type": "string",
+          "enum": ["verified", "researched", "unverified"],
+          "description": "verified = checked by a named reviewer; researched = from cited sources; unverified = general knowledge or a guess, must be confirmed by the user"
+        },
+        "sources": {
+          "type": "array",
+          "maxItems": 5,
+          "items": { "type": "string", "pattern": "^https://[^\\s]+$", "maxLength": 300 }
+        },
+        "checked": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" }
+      }
+    }
+  }
+}
